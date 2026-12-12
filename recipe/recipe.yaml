@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: azure-mgmt-containerinstance
-  version: "11.0.0"
+  version: "12.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 9b3ccb0e4b4a2bbd05bbc333dce3a8295f46a46ed65b1637649b7fbaaf44bc86
+  sha256: 95d2bc2de6919b23d4fbc33fa5665759b010ea0bb550eb95d08b1eeb80d9591e
 
 build:
   number: 0
